@@ -1,1 +1,0 @@
-![fondos noticias_proxmox](https://github.com/user-attachments/assets/b0a11001-76f8-43b0-8c7c-0a9a46c9122b)
